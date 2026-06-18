@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./style/output.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>   
+    <title>Cardápio Online</title>
+</head>
+<body>
+    <!--HEADER-->
+    <header class="w-full h-[420px] bg-zinc-900 bg-home" id="home">
+        <div class="w-full h-full flex flex-col justify-center items-center">
+            <img src="assets/logo.png" alt="Logo da Hamburgueria" class="w-32 h-32 rounded-full shadow-lg hover:scale-110 duration-200">
+
+            <h1 class="text-4xl mt-4 mb-2 font-bold text-white">Hamburgueria</h1>
+
+            <span class="text-white font-medium">Rua Pereira dos Santos 10, Grande Campinas - SP</span>
+
+            <div class="bg-green-600 px-2 py-1 mt-2 font-medium" id="date-span">
+                <span class="text-white">
+                    Seg á Dom - 18:00 as 22:00
+                </span>
+            </div>
+        </div>
+    </header>
+    <!-- END HEADER-->
+
+    <h2 class=" mx-auto text-2xl md:text-3xl font-bold text-center mt-9 mb-6">
+        Conheça Nosso Menu
+    </h2>
+
+    <!--MENU-->
+    <div id="menu"> 
+        <!--MAIN Hamburguers-->
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16">
+            <!--PRODUTO ITEM 1-->
+            <div class="flex gap-2">
+                <img 
+                    src="assets/hamb-1.png" 
+                    alt="Hamburger 1" 
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:rotate-2 duration-300"
+                >
+
+                <div>
+                    <p class="font-bold">
+                        Hamburguer Smash
+                    </p>
+                    <p class="text-sm">
+                        Pão levinho de fermentação natural de trigo, burger 160g, queijo prato e maionese da casa
+                    </p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg">
+                            R$ 18.90
+                        </p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name = "Hamburguer Smash"
+                            data-price = "18.90"    
+                        >
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!--END PRODUTO ITEM 1-->
+
+
+            <!--PRODUTO ITEM 2-->
+            <div class="flex gap-2">
+                <img 
+                    src="assets/hamb-2.png" 
+                    alt="Hamburger Duplo" 
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:rotate-2 duration-300"
+                >
+
+                <div>
+                    <p class="font-bold">
+                        Hamburger Duplo
+                    </p>
+                    <p class="text-sm">
+                        Pão levinho de fermentação natural de trigo, burger 160g, queijo prato e maionese da casa
+                    </p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg">
+                            R$ 32.90
+                        </p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name = "Hamburger Duplo"
+                            data-price = "32.90"    
+                        >
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!--END PRODUTO ITEM 2-->
+
+
+            <!--PRODUTO ITEM 3-->
+            <div class="flex gap-2">
+                <img 
+                    src="assets/hamb-3.png" 
+                    alt="Hamburger Queijo Duplo" 
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:rotate-2 duration-300"
+                >
+
+                <div>
+                    <p class="font-bold">
+                        Hamburger Queijo Duplo
+                    </p>
+                    <p class="text-sm">
+                        Pão levinho de fermentação natural de trigo, burger 160g, queijo prato, queijo parmesão e maionese da casa
+                    </p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg">
+                            29.75
+                        </p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name = "Hamburger Queijo Duplo"
+                            data-price = "29.75"    
+                        >
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!--END PRODUTO ITEM 3-->
+
+
+            <!--PRODUTO ITEM 4-->
+            <div class="flex gap-2">
+                <img 
+                    src="assets/hamb-4.png" 
+                    alt="Hamburger Chicken Salada" 
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:rotate-2 duration-300"
+                >
+
+                <div>
+                    <p class="font-bold">
+                        Hamburger Chicken Salada
+                    </p>
+                    <p class="text-sm">
+                        Pão levinho de fermentação natural de trigo, burger 160g, queijo prato, frango frito, salada, maionese da casa e molho verde da casa
+                    </p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg">
+                            25.99
+                        </p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name = "Hamburger Chicken Salada"
+                            data-price = "25.99"    
+                        >
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!--END PRODUTO ITEM 4-->
+        </main>
+        <!-- END MAIN Hamburguers-->
+
+
+        <div class="mx-auto my-2" id="text-bebida">
+            <h2 class="text-2xl md:text-3xl font-bold text-center mt-9 mb-6 bg-black text-white">
+                Bebidas
+            </h2>
+        </div>
+
+        <!--GRID BEBIDAS-->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16" id="menu">
+            
+            <!--PRODUTO ITEM 1-->
+            <div class="flex gap-2">
+                <img 
+                    src="assets/refri-1.png" 
+                    alt="Coca-Cola de 350ml" 
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:rotate-2 duration-300"
+                >
+
+                <div class="w-full">
+                    <p class="font-bold">
+                        Coca-Cola Lata
+                    </p>
+                    <p class="text-sm">
+                        Coca-Cola de 350ml
+                    </p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg">
+                            R$ 5,00
+                        </p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name = "Coca-Cola Lata"
+                            data-price = "R$ 5,00"  
+                        >
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!--END PRODUTO ITEM 1-->
+
+
+            <!--PRODUTO ITEM 2-->
+            <div class="flex gap-2">
+                <img 
+                    src="assets/refri-2.png" 
+                    alt="Guaraná Lata" 
+                    class="w-28 h-28 rounded-md hover:scale-110 hover:rotate-2 duration-300"
+                >
+
+                <div class="w-full">
+                    <p class="font-bold">
+                        Guaraná Lata
+                    </p>
+                    <p class="text-sm">
+                        Guaraná Antarctica 350ml
+                    </p>
+
+                    <div class="flex items-center gap-2 justify-between mt-3">
+                        <p class="font-bold text-lg">
+                            R$ 4,50
+                        </p>
+                        <button 
+                            class="bg-gray-900 px-5 rounded add-to-cart-btn"
+                            data-name = "Guaraná Antarctica 350ml"
+                            data-price = "R$ 4,50"
+                        >
+                                <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!--END PRODUTO ITEM 2-->
+        </div>
+        <!--END GRID BEBIDAS-->
+    </div>
+    <!--END MENU-->
+
+    <!--MODAL CART-->
+    <div 
+        class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] justify-center items-center hidden"
+        id="cart-modal"
+    >
+        <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+            <h2 class="text-center font-bold text-2xl mb-2">Meu Carrinho</h2>
+
+            <div id="cart-items" class="flex justify-between mb-2 flex-col"></div>
+            
+            <p class="font-bold">Total: <span id="cart-total">0.00</span></p>
+
+            <p class="font-bold mt-4">Endereço de entrega:</p>
+            <input 
+                type="text"
+                placeholder="Digite seu endereço completo..."
+                id="adress"
+                class="w-full border-2 rounded p-1 my-1"
+            >
+            <p class="text-red-500 font-medium hidden" id="address-warn">Digite seu endereço completo para entrega!</p>
+
+            <div class="flex justify-between items-center mt-5 w-full">
+                <button id="close-modal-btn" class="hover:cursor-pointer">
+                    Fechar
+                </button>
+                <button id="checkout-btn" class="bg-green-500 text-white px-4 py-1 rounded hover:cursor-pointer">Finalizar Pedido</button>
+            </div>
+        </div>
+    </div>
+    <!--END MODAL CART-->
+
+    <!--BUTTON CART FOOTER-->
+    <footer class="w-full bg-red-500 py-2 fixed bottom-0 z-40 flex justify-center">
+        <button class="flex justify-center gap-2 font-bold text-white w-full hover:cursor-pointer" id="cart-btn">
+            (<span id="cart-count" class="">0</span>)
+            Ver meu carrinho
+            <i class="fa fa-cart-plus text-lg text-white"></i>
+        </button>
+    </footer>
+    <!--END BUTTON CART FOOTER-->
+
+    <script src="scripts.js"></script>
+</body>
+</html>
