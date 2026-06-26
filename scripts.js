@@ -8,6 +8,7 @@ const closeModalBtn = document.getElementById("close-modal-btn");
 const cartCounter = document.getElementById("cart-count");
 const addressInput = document.getElementById("address");
 const addressWarn = document.getElementById("address-warn");
+const removeBtn = document.getElementsByClassName("removeBtn")
 
 let cart = []
 
@@ -47,7 +48,7 @@ menu.addEventListener('click', (e) => {
     }
 })
 
-//função para adicionar no carrinho
+//função para adicionar no carrinho validando se o item já existe ou não
 function addToCart(name, price) {
     const existingItem = cart.find(item => item.name === name)
 
@@ -85,13 +86,14 @@ function updateCartModal() {
                     <p class = 'font-medium mt-2 '>R$ ${item.price.toFixed(2)}</p>
                 </div>
 
-                <button>Remover</button>
+                <button class="removeBtn" data-name="${item.name}">Remover</button>
             </div>
         `
 
         cartItemsContainer.appendChild(cartItemElement)
 
         total += item.price * item.quantity
+
     })
 
     //formata o valor total do pedido
@@ -99,4 +101,50 @@ function updateCartModal() {
         style:'currency',
         currency: 'BRL'
     });
+
+    attCartCounter()
+}
+
+//Atualiza a quantidade de itens no carrinho
+function attCartCounter() {
+    attAddCartCounter()
+}
+
+//atualiza o contador de itens no carrinho em função dos itens que estão sendo adicionados
+function attAddCartCounter() {
+    let quantidadeItens = 0
+    cart.forEach(item => {
+        quantidadeItens += item.quantity
+
+    })
+
+    cartCounter.innerHTML = `${quantidadeItens}`
+}
+
+// atualiza o contador de itens no carrinho em função dos itens que estão sendo removidos
+cartItemsContainer.addEventListener("click", function (e) {
+    if(event.target.classList.contains("removeBtn")) {
+        const name = e.target.getAttribute("data-name")
+
+        removeItemCart(name)
+    }
+})
+
+function removeItemCart(name) {
+    const i = cart.findIndex(item => item.name === name)
+
+    if(i != -1 ) {
+        const item = cart[i]
+        
+        if (item.quantity > 1) {
+            item.quantity -= 1
+            
+            updateCartModal()
+        }else{
+            cart.splice(i,1)
+            updateCartModal()
+        }
+    }
+
+    attCartCounter()
 }
